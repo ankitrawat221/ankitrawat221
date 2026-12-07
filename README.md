@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/hero.svg" width="100%" alt="Ankit Singh Rawat — Full Stack Engineer, IoT x AI Systems Builder"/>
+<img src="assets/hero.svg" width="100%" alt="Ankit Singh Rawat — Full Stack Engineer, IoT x AI Systems Builder"/>
 
 <br/>
 
@@ -11,29 +11,29 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> whoami`
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/about.svg" width="100%" alt="About Ankit"/>
+<img src="assets/about.svg" width="100%" alt="About Ankit"/>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> achievements`
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/achievements.svg" width="100%" alt="India Innovates 2026 National Finalist, Tech Expo IIT Guwahati 4th place, Patent Filed"/>
+<img src="assets/achievements.svg" width="100%" alt="India Innovates 2026 National Finalist, Tech Expo IIT Guwahati 4th place, Patent Filed"/>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> projects --featured`
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/ankitrawat221/FinMate"><img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/project-finmate.svg" width="100%" alt="FinMate"/></a>
+      <a href="https://github.com/ankitrawat221/FinMate"><img src="assets/project-finmate.svg" width="100%" alt="FinMate"/></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/ankitrawat221/RESIDHAN-PROJECT"><img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/project-residhan.svg" width="100%" alt="ResiDhan"/></a>
+      <a href="https://github.com/ankitrawat221/RESIDHAN-PROJECT"><img src="assets/project-residhan.svg" width="100%" alt="ResiDhan"/></a>
     </td>
   </tr>
 </table>
@@ -49,17 +49,17 @@
 <summary><b>🧠 ResiDhan — system architecture (click to expand)</b></summary>
 <br/>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/architecture.svg" width="100%" alt="ResiDhan high-level system flow"/>
+<img src="assets/architecture.svg" width="100%" alt="ResiDhan high-level system flow"/>
 
 </details>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> stack --list`
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/stack.svg" width="100%" alt="Tech stack"/>
+<img src="assets/stack.svg" width="100%" alt="Tech stack"/>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> experience`
 
@@ -75,11 +75,11 @@
 | **Kendriya Vidyalaya** | Class XII | CGPA **8.54 / 10** | May 2024 |
 | **Kendriya Vidyalaya** | Class X | CGPA **8.23 / 10** | May 2022 |
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> github --stats`
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/stats.svg" width="100%" alt="Live GitHub statistics"/>
+<img src="assets/stats.svg" width="100%" alt="Live GitHub statistics"/>
 
 <div align="center">
 
@@ -87,7 +87,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/ankitrawat221/ankitrawat221/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `> now`
 
